@@ -1,0 +1,6 @@
+__pycache__/
+*.pt
+*.npz
+runs*/
+data/
+.env
